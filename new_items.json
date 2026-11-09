@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-11-02",
+ "fetchedAt": "2026-11-09",
  "items": [
   {
    "item_code": "19402",
@@ -20,15 +20,6 @@
    "genre": "ミニ四駆"
   },
   {
-   "item_code": "95423",
-   "name": "軽量2段アルミローラーセット （13-12mm）（レッド）",
-   "release": "2027年1月発送予定",
-   "price": "1,320円",
-   "image": "https://d7z22c0gz59ng.cloudfront.net/japan_contents/img/usr/item/9/95423/95423_s.jpg",
-   "url": "https://www.tamiya.com/japan/products/95423/index.html",
-   "genre": "ミニ四駆"
-  },
-  {
    "item_code": "95404",
    "name": "HG 軽量19mmオールアルミベアリングローラー （レッド）",
    "release": "2027年1月発送予定",
@@ -38,18 +29,27 @@
    "genre": "ミニ四駆"
   },
   {
-   "item_code": "95721",
-   "name": "2027年 干支ミニ四駆「未年」",
-   "release": "2026年12月発売予定",
-   "price": "1,650円",
-   "image": "https://d7z22c0gz59ng.cloudfront.net/cms/img/usr/item/9/95721/95721_s.jpg",
-   "url": "https://www.tamiya.com/japan/products/95721/index.html",
+   "item_code": "95423",
+   "name": "軽量2段アルミローラーセット （13-12mm）（レッド）",
+   "release": "2027年1月発送予定",
+   "price": "1,320円",
+   "image": "https://d7z22c0gz59ng.cloudfront.net/japan_contents/img/usr/item/9/95423/95423_s.jpg",
+   "url": "https://www.tamiya.com/japan/products/95423/index.html",
+   "genre": "ミニ四駆"
+  },
+  {
+   "item_code": "18106",
+   "name": "ネオVQS アドバンスパック (VZシャーシ)",
+   "release": "2026年12月19日(土)ごろ発売",
+   "price": "3,300円",
+   "image": "https://d7z22c0gz59ng.cloudfront.net/cms/img/usr/item/9/95598/95598_s.jpg",
+   "url": "https://www.tamiya.com/japan/products/18106/index.html",
    "genre": "ミニ四駆"
   },
   {
    "item_code": "95512",
    "name": "ブロッケンギガント ブラック プレミアム(FM-Aシャーシ)",
-   "release": "2026年12月発売予定",
+   "release": "2026年12月19日(土)ごろ発売",
    "price": "1,430円",
    "image": "https://d7z22c0gz59ng.cloudfront.net/japan_contents/img/usr/item/9/95512/95512_s.jpg",
    "url": "https://www.tamiya.com/japan/products/95512/index.html",
@@ -58,19 +58,19 @@
   {
    "item_code": "18107",
    "name": "ホーネットJr. (VZシャーシ)",
-   "release": "2026年12月発売予定",
+   "release": "2026年12月12日(土)ごろ発売",
    "price": "1,540円",
    "image": "https://d7z22c0gz59ng.cloudfront.net/cms/img/usr/item/1/18107/18107_s.jpg",
    "url": "https://www.tamiya.com/japan/products/18107/index.html",
    "genre": "ミニ四駆"
   },
   {
-   "item_code": "18106",
-   "name": "ネオVQS アドバンスパック (VZシャーシ)",
-   "release": "2026年12月発送予定",
-   "price": "3,300円",
-   "image": "https://d7z22c0gz59ng.cloudfront.net/cms/img/usr/item/9/95598/95598_s.jpg",
-   "url": "https://www.tamiya.com/japan/products/18106/index.html",
+   "item_code": "95721",
+   "name": "2027年 干支ミニ四駆「未年」",
+   "release": "2026年12月12日(土)ごろ発売",
+   "price": "1,650円",
+   "image": "https://d7z22c0gz59ng.cloudfront.net/cms/img/usr/item/9/95721/95721_s.jpg",
+   "url": "https://www.tamiya.com/japan/products/95721/index.html",
    "genre": "ミニ四駆"
   },
   {
@@ -121,7 +121,7 @@
   {
    "item_code": "95731",
    "name": "ブロッケンギガント ゴジラ-0.0バージョン",
-   "release": "2026年11月7日(土)ごろ発売",
+   "release": "2026年11月7日(土)ごろ発売 ※11月3日(火･祝)より全国の映画館、ゴジラ･ストアにて発売",
    "price": "1,760円",
    "image": "https://d7z22c0gz59ng.cloudfront.net/cms/img/usr/item/9/95731/95731_s.jpg",
    "url": "https://www.tamiya.com/japan/products/95731/index.html",
@@ -278,60 +278,6 @@
    "price": "594円",
    "image": "https://d7z22c0gz59ng.cloudfront.net/cms/img/usr/item/9/95712/95712_s.jpg",
    "url": "https://www.tamiya.com/japan/products/95712/index.html",
-   "genre": "ミニ四駆"
-  },
-  {
-   "item_code": "95233",
-   "name": "ブラックメッキ ビスセット",
-   "release": "2026年8月29日(土)ごろ発売",
-   "price": "660円",
-   "image": "https://d7z22c0gz59ng.cloudfront.net/cms/img/usr/item/9/95233/95233_s.jpg",
-   "url": "https://www.tamiya.com/japan/products/95233/index.html",
-   "genre": "ミニ四駆"
-  },
-  {
-   "item_code": "95189",
-   "name": "レーサーミニ四駆40周年記念 アトミックチューン2モーターPRO",
-   "release": "2026年8月29日(土)ごろ発売",
-   "price": "462円",
-   "image": "https://d7z22c0gz59ng.cloudfront.net/cms/img/usr/item/9/95189/95189_s.jpg",
-   "url": "https://www.tamiya.com/japan/products/95189/index.html",
-   "genre": "ミニ四駆"
-  },
-  {
-   "item_code": "95188",
-   "name": "レーサーミニ四駆40周年記念 アトミックチューン2モーター",
-   "release": "2026年8月29日(土)ごろ発売",
-   "price": "462円",
-   "image": "https://d7z22c0gz59ng.cloudfront.net/cms/img/usr/item/9/95188/95188_s.jpg",
-   "url": "https://www.tamiya.com/japan/products/95188/index.html",
-   "genre": "ミニ四駆"
-  },
-  {
-   "item_code": "95379",
-   "name": "軽量2段アルミローラーセット (13-12mm)",
-   "release": "2026年8月29日(土)ごろ発売",
-   "price": "990円",
-   "image": "https://d7z22c0gz59ng.cloudfront.net/japan_contents/img/usr/item/9/95379/95379_s.jpg",
-   "url": "https://www.tamiya.com/japan/products/95379/index.html",
-   "genre": "ミニ四駆"
-  },
-  {
-   "item_code": "18025",
-   "name": "1/32 ダッシュ1号・皇帝（エンペラー）タイプ3シャーシ仕様",
-   "release": "2026年8月29日(土)ごろ発売",
-   "price": "1,430円",
-   "image": "https://d7z22c0gz59ng.cloudfront.net/cms/img/usr/item/1/18025/18025_s.jpg",
-   "url": "https://www.tamiya.com/japan/products/18025/index.html",
-   "genre": "ミニ四駆"
-  },
-  {
-   "item_code": "95703",
-   "name": "ゼンペラー3 ポリカボディスペシャル （VZシャーシ） -レーサーミニ四駆40周年記念-",
-   "release": "2026年8月8日(土)ごろ発売",
-   "price": "1,650円",
-   "image": "https://d7z22c0gz59ng.cloudfront.net/cms/img/usr/item/9/95703/info/95703_s.jpg",
-   "url": "https://www.tamiya.com/japan/products/95703/index.html",
    "genre": "ミニ四駆"
   }
  ]
