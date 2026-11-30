@@ -4061,7 +4061,7 @@
  {
   "item_code": "18102",
   "name": "ミニ四駆 オオカミ2 (ARシャーシ)",
-  "price": 1320,
+  "price": 1540,
   "image": "https://d7z22c0gz59ng.cloudfront.net/cms/img/usr/item/1/18102/18102_s.jpg",
   "url": "https://www.tamiya.com/japan/products/18102/index.html",
   "genre": "キット",
@@ -5271,7 +5271,7 @@
  {
   "item_code": "18711",
   "name": "トライロング （FM-Aシャーシ）",
-  "price": 1100,
+  "price": 1430,
   "image": "https://d7z22c0gz59ng.cloudfront.net/cms/img/usr/item/1/18711/18711_s.jpg",
   "url": "https://www.tamiya.com/japan/products/18711/index.html",
   "genre": "キット",
@@ -5337,7 +5337,7 @@
  {
   "item_code": "18092",
   "name": "ミニ四駆パンダ2",
-  "price": 1210,
+  "price": 1650,
   "image": "https://d7z22c0gz59ng.cloudfront.net/cms/img/usr/item/1/18092/18092_s.jpg",
   "url": "https://www.tamiya.com/japan/products/18092/index.html",
   "genre": "キット",
@@ -5425,7 +5425,7 @@
  {
   "item_code": "18709",
   "name": "バロンビエント （FM-Aシャーシ）",
-  "price": 1210,
+  "price": 1320,
   "image": "https://d7z22c0gz59ng.cloudfront.net/cms/img/usr/item/1/18709/18709_s.jpg",
   "url": "https://www.tamiya.com/japan/products/18709/index.html",
   "genre": "キット",
@@ -5502,7 +5502,7 @@
  {
   "item_code": "18648",
   "name": "1/32 マッドレイザー （MAシャーシ）",
-  "price": 1100,
+  "price": 1430,
   "image": "https://d7z22c0gz59ng.cloudfront.net/japan_contents/img/usr/item/1/18648/18648_s.jpg",
   "url": "https://www.tamiya.com/japan/products/18648/index.html",
   "genre": "キット",
@@ -5535,7 +5535,7 @@
  {
   "item_code": "18707",
   "name": "1/32 ラウディーブル （FM-Aシャーシ）",
-  "price": 1210,
+  "price": 1430,
   "image": "https://d7z22c0gz59ng.cloudfront.net/japan_contents/img/usr/item/1/18707/18707_s.jpg",
   "url": "https://www.tamiya.com/japan/products/18707/index.html",
   "genre": "キット",
@@ -5544,22 +5544,22 @@
   "gp_no": ""
  },
  {
-  "item_code": "18088",
-  "name": "ミニ四駆フクロウ",
+  "item_code": "18087",
+  "name": "ミニ四駆ホーク",
   "price": 1540,
-  "image": "https://d7z22c0gz59ng.cloudfront.net/japan_contents/img/usr/item/1/18088/18088_s.jpg",
-  "url": "https://www.tamiya.com/japan/products/18088/index.html",
+  "image": "https://d7z22c0gz59ng.cloudfront.net/japan_contents/img/usr/item/1/18087/18087_s.jpg",
+  "url": "https://www.tamiya.com/japan/products/18087/index.html",
   "genre": "キット",
   "genre_key": "kit",
   "official_category": "1/32 レーサーミニ四駆シリーズ",
   "gp_no": ""
  },
  {
-  "item_code": "18087",
-  "name": "ミニ四駆ホーク",
-  "price": 1210,
-  "image": "https://d7z22c0gz59ng.cloudfront.net/japan_contents/img/usr/item/1/18087/18087_s.jpg",
-  "url": "https://www.tamiya.com/japan/products/18087/index.html",
+  "item_code": "18088",
+  "name": "ミニ四駆フクロウ",
+  "price": 1540,
+  "image": "https://d7z22c0gz59ng.cloudfront.net/japan_contents/img/usr/item/1/18088/18088_s.jpg",
+  "url": "https://www.tamiya.com/japan/products/18088/index.html",
   "genre": "キット",
   "genre_key": "kit",
   "official_category": "1/32 レーサーミニ四駆シリーズ",
@@ -6094,6 +6094,17 @@
   "gp_no": ""
  },
  {
+  "item_code": "18084",
+  "name": "ミニ四駆パンダ（スーパーIIシャーシ）",
+  "price": 1540,
+  "image": "https://d7z22c0gz59ng.cloudfront.net/japan_contents/img/usr/item/1/18084/18084_s.jpg",
+  "url": "https://www.tamiya.com/japan/products/18084/index.html",
+  "genre": "キット",
+  "genre_key": "kit",
+  "official_category": "1/32 レーサーミニ四駆シリーズ",
+  "gp_no": ""
+ },
+ {
   "item_code": "19444",
   "name": "1/32 ビートマグナム プレミアム （ARシャーシ）",
   "price": 1430,
@@ -6102,17 +6113,6 @@
   "genre": "キット",
   "genre_key": "kit",
   "official_category": "1/32 フルカウルミニ四駆シリーズ",
-  "gp_no": ""
- },
- {
-  "item_code": "18084",
-  "name": "ミニ四駆パンダ（スーパーIIシャーシ）",
-  "price": 1320,
-  "image": "https://d7z22c0gz59ng.cloudfront.net/japan_contents/img/usr/item/1/18084/18084_s.jpg",
-  "url": "https://www.tamiya.com/japan/products/18084/index.html",
-  "genre": "キット",
-  "genre_key": "kit",
-  "official_category": "1/32 レーサーミニ四駆シリーズ",
   "gp_no": ""
  },
  {
@@ -6248,22 +6248,22 @@
   "gp_no": ""
  },
  {
-  "item_code": "18081",
-  "name": "1/32 ダイハツ コペン RMZ （VSシャーシ）",
-  "price": 1430,
-  "image": "https://d7z22c0gz59ng.cloudfront.net/japan_contents/img/usr/item/1/18081/18081_s.jpg",
-  "url": "https://www.tamiya.com/japan/products/18081/index.html",
+  "item_code": "18082",
+  "name": "ダイハツ コペン XMZ （スーパーIIシャーシ）",
+  "price": 1210,
+  "image": "https://d7z22c0gz59ng.cloudfront.net/japan_contents/img/usr/item/1/18082/18082_s.jpg",
+  "url": "https://www.tamiya.com/japan/products/18082/index.html",
   "genre": "キット",
   "genre_key": "kit",
   "official_category": "1/32 レーサーミニ四駆シリーズ",
   "gp_no": ""
  },
  {
-  "item_code": "18082",
-  "name": "ダイハツ コペン XMZ （スーパーIIシャーシ）",
-  "price": 1210,
-  "image": "https://d7z22c0gz59ng.cloudfront.net/japan_contents/img/usr/item/1/18082/18082_s.jpg",
-  "url": "https://www.tamiya.com/japan/products/18082/index.html",
+  "item_code": "18081",
+  "name": "1/32 ダイハツ コペン RMZ （VSシャーシ）",
+  "price": 1430,
+  "image": "https://d7z22c0gz59ng.cloudfront.net/japan_contents/img/usr/item/1/18081/18081_s.jpg",
+  "url": "https://www.tamiya.com/japan/products/18081/index.html",
   "genre": "キット",
   "genre_key": "kit",
   "official_category": "1/32 レーサーミニ四駆シリーズ",
@@ -7460,7 +7460,7 @@
  {
   "item_code": "19023",
   "name": "1/32 三菱 パジェロ V6 3500",
-  "price": 1210,
+  "price": 1320,
   "image": "https://d7z22c0gz59ng.cloudfront.net/japan_contents/img/usr/item/1/19023/19023_s.jpg",
   "url": "https://www.tamiya.com/japan/products/19023/index.html",
   "genre": "キット",
@@ -7614,7 +7614,7 @@
  {
   "item_code": "19022",
   "name": "1/32 スズキ ジムニー ワイド",
-  "price": 1210,
+  "price": 1320,
   "image": "https://d7z22c0gz59ng.cloudfront.net/cms/img/usr/item/1/19022/19022_s.jpg",
   "url": "https://www.tamiya.com/japan/products/19022/index.html",
   "genre": "キット",
@@ -8021,7 +8021,7 @@
  {
   "item_code": "19017",
   "name": "1/32 トヨタ ハイラックス サーフ SSR-G",
-  "price": 1210,
+  "price": 1320,
   "image": "https://d7z22c0gz59ng.cloudfront.net/japan_contents/img/usr/item/1/19017/19017_s.jpg",
   "url": "https://www.tamiya.com/japan/products/19017/index.html",
   "genre": "キット",
@@ -15829,6 +15829,17 @@
   "gp_no": ""
  },
  {
+  "item_code": "74068",
+  "name": "エッチングバサミ",
+  "price": 1980,
+  "image": "https://d7z22c0gz59ng.cloudfront.net/japan_contents/img/usr/item/7/74068/74068_s.jpg",
+  "url": "https://www.tamiya.com/japan/products/74068/index.html",
+  "genre": "クラフトツール",
+  "genre_key": "tool",
+  "official_category": "ニッパー・カッター",
+  "gp_no": ""
+ },
+ {
   "item_code": "74066",
   "name": "エッチングヤスリ",
   "price": 1100,
@@ -15837,17 +15848,6 @@
   "genre": "クラフトツール",
   "genre_key": "tool",
   "official_category": "ヤスリ",
-  "gp_no": ""
- },
- {
-  "item_code": "74068",
-  "name": "エッチングバサミ",
-  "price": 1650,
-  "image": "https://d7z22c0gz59ng.cloudfront.net/japan_contents/img/usr/item/7/74068/74068_s.jpg",
-  "url": "https://www.tamiya.com/japan/products/74068/index.html",
-  "genre": "クラフトツール",
-  "genre_key": "tool",
-  "official_category": "ニッパー・カッター",
   "gp_no": ""
  },
  {
