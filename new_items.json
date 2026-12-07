@@ -1,15 +1,6 @@
 {
- "fetchedAt": "2026-11-30",
+ "fetchedAt": "2026-12-07",
  "items": [
-  {
-   "item_code": "19402",
-   "name": "1/32 ソニックセイバー",
-   "release": "2027年4月発売予定",
-   "price": "1,320円",
-   "image": "https://d7z22c0gz59ng.cloudfront.net/japan_contents/img/usr/item/1/19402/19402_s.jpg",
-   "url": "https://www.tamiya.com/japan/products/19402/index.html",
-   "genre": "ミニ四駆"
-  },
   {
    "item_code": "19401",
    "name": "1/32 マグナムセイバー",
@@ -20,9 +11,18 @@
    "genre": "ミニ四駆"
   },
   {
+   "item_code": "19402",
+   "name": "1/32 ソニックセイバー",
+   "release": "2027年4月発売予定",
+   "price": "1,320円",
+   "image": "https://d7z22c0gz59ng.cloudfront.net/japan_contents/img/usr/item/1/19402/19402_s.jpg",
+   "url": "https://www.tamiya.com/japan/products/19402/index.html",
+   "genre": "ミニ四駆"
+  },
+  {
    "item_code": "95404",
    "name": "HG 軽量19mmオールアルミベアリングローラー （レッド）",
-   "release": "2027年1月発送予定",
+   "release": "2027年1月23日(土)ごろ発売",
    "price": "1,078円",
    "image": "https://d7z22c0gz59ng.cloudfront.net/japan_contents/img/usr/item/9/95404/95404_s.jpg",
    "url": "https://www.tamiya.com/japan/products/95404/index.html",
@@ -31,10 +31,19 @@
   {
    "item_code": "95423",
    "name": "軽量2段アルミローラーセット （13-12mm）（レッド）",
-   "release": "2027年1月発送予定",
+   "release": "2027年1月23日(土)ごろ発売",
    "price": "1,320円",
    "image": "https://d7z22c0gz59ng.cloudfront.net/japan_contents/img/usr/item/9/95423/95423_s.jpg",
    "url": "https://www.tamiya.com/japan/products/95423/index.html",
+   "genre": "ミニ四駆"
+  },
+  {
+   "item_code": "95722",
+   "name": "2段低摩擦プラローラー(19-19mm)ブラック",
+   "release": "2027年1月23日(土)ごろ発売",
+   "price": "308円",
+   "image": "https://d7z22c0gz59ng.cloudfront.net/cms/img/usr/item/9/95722/95722_s.jpg",
+   "url": "https://www.tamiya.com/japan/products/95722/index.html",
    "genre": "ミニ四駆"
   },
   {
@@ -224,60 +233,6 @@
    "price": "1,540円",
    "image": "https://d7z22c0gz59ng.cloudfront.net/cms/img/usr/item/9/95707/95707_s.jpg",
    "url": "https://www.tamiya.com/japan/products/95707/index.html",
-   "genre": "ミニ四駆"
-  },
-  {
-   "item_code": "95719",
-   "name": "2mmアルミロックナット （ブラック5個）",
-   "release": "2026年9月19日(土)ごろ発売",
-   "price": "550円",
-   "image": "https://d7z22c0gz59ng.cloudfront.net/cms/img/usr/item/9/95719/95719_s.jpg",
-   "url": "https://www.tamiya.com/japan/products/95719/index.html",
-   "genre": "ミニ四駆"
-  },
-  {
-   "item_code": "95710",
-   "name": "スーパーFM 蛍光カラーシャーシセット(オレンジ・イエロー)",
-   "release": "2026年9月19日(土)ごろ発売",
-   "price": "660円",
-   "image": "https://d7z22c0gz59ng.cloudfront.net/cms/img/usr/item/9/95710/95710_s.jpg",
-   "url": "https://www.tamiya.com/japan/products/95710/index.html",
-   "genre": "ミニ四駆"
-  },
-  {
-   "item_code": "95424",
-   "name": "2mmアルミロックナット （グリーン5個）",
-   "release": "2026年9月19日(土)ごろ発売",
-   "price": "550円",
-   "image": "https://d7z22c0gz59ng.cloudfront.net/cms/img/usr/item/9/95424/95424_s.jpg",
-   "url": "https://www.tamiya.com/japan/products/95424/index.html",
-   "genre": "ミニ四駆"
-  },
-  {
-   "item_code": "15551",
-   "name": "13mmプラローラー（ブルー）ベアリング仕様",
-   "release": "2026年9月12日(土)ごろ発売",
-   "price": "814円",
-   "image": "https://d7z22c0gz59ng.cloudfront.net/japan_contents/img/usr/item/1/15551/15551_s.jpg",
-   "url": "https://www.tamiya.com/japan/products/15551/index.html",
-   "genre": "ミニ四駆"
-  },
-  {
-   "item_code": "95713",
-   "name": "レッドスパイクタイヤ &amp; シルバーメッキホイールセット",
-   "release": "2026年9月12日(土)ごろ発売",
-   "price": "352円",
-   "image": "https://d7z22c0gz59ng.cloudfront.net/cms/img/usr/item/9/95713/95713_s.jpg",
-   "url": "https://www.tamiya.com/japan/products/95713/index.html",
-   "genre": "ミニ四駆"
-  },
-  {
-   "item_code": "95712",
-   "name": "ダッシュ１号･皇帝（エンペラー）シルバーメッキボディセット",
-   "release": "2026年9月12日(土)ごろ発売",
-   "price": "594円",
-   "image": "https://d7z22c0gz59ng.cloudfront.net/cms/img/usr/item/9/95712/95712_s.jpg",
-   "url": "https://www.tamiya.com/japan/products/95712/index.html",
    "genre": "ミニ四駆"
   }
  ]
